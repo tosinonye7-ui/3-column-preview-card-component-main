@@ -1,0 +1,155 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+
+body{
+  display: flex;
+  flex-direction: column;
+}
+
+.container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+   align-items: center;
+  padding: 20px 0px;
+}
+
+img{
+  display: block;
+  width: 20%;
+}
+
+.first{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: hsl(31, 77%, 52%);
+  color: hsl(0, 0%, 95%);
+  width: 200px;
+  border-top-left-radius: 5px;
+  padding: 20px 30px;
+  height: 250px;
+}
+
+button{
+  border-radius: 20px;
+  background-color: #fff;
+  border: none;
+  padding: 10px 10px;
+  width: 110px;
+  color: hsl(31, 77%, 52%);;
+}
+
+.cc:hover{
+  border: 1px solid white;
+ background-color: hsl(31, 77%, 52%); 
+  color: white;
+  cursor: pointer;
+}
+
+.Second{
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: hsl(184, 100%, 22%);
+  color: hsl(0, 0%, 95%);
+  width: 200px;
+  padding: 20px 30px;
+}
+
+.btn{
+  border-radius: 20px;
+  border: none;
+  color: hsl(184, 100%, 22%);
+  padding: 10px 10px;
+  width: 110px;
+}
+
+.btn:hover{
+  border: 1px solid white;
+  color: white;
+  background-color: hsl(184, 100%, 22%);
+  cursor: pointer;
+}
+
+.third{
+  background-color: hsl(179, 100%, 13%);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: hsl(0, 0%, 95%);
+  width: 200px;
+  padding: 20px 30px;
+  height: 250px;
+  border-bottom-left-radius: 5px;
+  border-bottom-right-radius: 5px; 
+}
+
+
+.bb{
+  border-radius: 20px;
+  border: none;
+  color: hsl(179, 100%, 13%);
+  padding: 10px 10px;
+  width: 110px;
+}
+
+.attribution{
+  text-align: center;
+}
+
+.bb:hover{
+  border: 1px solid white;
+  color: white;
+  background-color: hsl(179, 100%, 13%);
+  cursor: pointer;
+}
+
+@media (min-width: 768px) {
+  .container{
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   margin-top: 30px;
+   align-items: center;
+  }
+
+  .first{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: 350px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+  }
+
+  .Second{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: 350px; 
+  }
+
+  .third{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    height: 350px;
+    border-top-right-radius: 5px;
+   border-bottom-left-radius: 0px;
+  }
+
+  .bb{
+    margin-top: 50px;
+  }
+
+  .btn{
+     margin-top: 50px;
+  }
+
+  .cc{
+     margin-top: 50px;
+  }
+}
